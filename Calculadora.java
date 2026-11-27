@@ -1,5 +1,5 @@
 /**
-* Calculadora sencilla.
+* Calculadora sencilla.ne
 * Proyecto de práctica de Git y GitHub.
 */
 public class Calculadora {
